@@ -1,0 +1,3 @@
+RAG means Retrieval Augmented Generation. The AI first searches documents, then answers using what it found. This reduces hallucination because answers come from real documents with sources.
+Prompt injection is an attack where someone writes a fake instruction to trick an AI agent. Guardrails check the input and block these attacks.
+An AI agent plans steps, uses tools and finishes a task. A chatbot only replies with text.
